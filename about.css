@@ -1,0 +1,167 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    width: 100%;
+    padding: 25px 50px;
+    background: #1e2a33;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+header nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: white;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    width: 90%;
+    margin: 50px auto 80px auto;
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.title-line {
+    width: 25%;
+    height: 3px;
+    background: #d84747;
+    border: none;
+    margin: 10px auto 30px auto;
+}
+
+.about-text {
+    width: 80%;
+    margin: 0 auto 40px auto;
+    line-height: 1.7;
+    color: #555;
+}
+
+/* LISTS */
+.lists {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+.lists ul {
+    list-style: none;
+}
+
+.lists li {
+    margin-bottom: 15px;
+    font-size: 15px;
+    color: #444;
+}
+
+/* STATISTICS */
+.stats {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+.stat h3 {
+    font-size: 32px;
+    color: #d84747;
+}
+
+.stat p {
+    margin-top: 5px;
+    color: #444;
+    letter-spacing: 1px;
+}
+
+/* CTA BOX */
+.cta-box {
+    width: 100%;
+    background: linear-gradient(90deg, #d84747, #f06292);
+    padding: 40px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+}
+
+.cta-btn {
+    padding: 15px 40px;
+    border: 3px solid white;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    letter-spacing: 2px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: white;
+    color: #d84747;
+}
+
+/* RESPONSIVE DESIGN */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .lists {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .stats {
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+
+    .cta-box {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+}
+
+/* Phones */
+@media (max-width: 600px) {
+    .about-section h2 {
+        font-size: 26px;
+    }
+
+    .about-text {
+        width: 100%;
+    }
+
+    .stats {
+        gap: 20px;
+    }
+
+    .cta-btn {
+        width: 100%;
+        text-align: center;
+    }
+}

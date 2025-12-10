@@ -1,0 +1,262 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+header .logo {
+    font-size: 28px;
+    color: white;
+    font-weight: bold;
+}
+
+header nav a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+}
+
+.hero .bg-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    filter: brightness(40%);
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    width: 90%;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-content button {
+    background: white;
+    color: #c44545;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.hero-content button:hover {
+    background: #c44545;
+    color: white;
+}
+.card {
+    width: 80%;
+    max-width: 900px;
+    background: white;
+    margin: 40px auto;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.card-img {
+    width: 50%;
+    object-fit: cover;
+}
+
+.card-content {
+    width: 50%;
+    padding: 40px;
+}
+
+.card-content h2 {
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.card-content p {
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.more-btn {
+    padding: 10px 30px;
+    border-radius: 25px;
+    border: 2px solid #c44545;
+    background: transparent;
+    color: #c44545;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.more-btn:hover {
+    background: #c44545;
+    color: white;
+}
+.card {
+    width: 80%;
+    max-width: 900px;
+    background: white;
+    margin: 40px auto;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Reverse layout (text left, image right) */
+.card.reverse {
+    flex-direction: row;
+}
+
+.card-img {
+    width: 50%;
+    object-fit: cover;
+}
+
+.card-content {
+    width: 50%;
+    padding: 40px;
+}
+
+.card-content h2 {
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.card-content p {
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.more-btn {
+    padding: 10px 30px;
+    border-radius: 25px;
+    border: 2px solid #c44545;
+    background: transparent;
+    color: #c44545;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.more-btn:hover {
+    background: #c44545;
+    color: white;
+}
+body {
+    font-family: sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 40px 10px;
+    text-align: center;
+}
+
+/* Features wrapper */
+.features {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 0;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 0 auto 40px;
+}
+
+/* Card */
+.card {
+    background: #1f2a35;
+    color: #d7d7d7;
+    padding: 40px 25px;
+    width: 33.33%;
+    min-width: 260px;
+    box-sizing: border-box;
+}
+
+.card .icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #ff4e6d;
+}
+
+.card h3 {
+    color: #fff;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.card p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Middle gradient card */
+.highlight {
+    background: linear-gradient(180deg, #ff4b59, #ff3c87);
+    color: #ffffff;
+}
+
+/* Footer */
+footer {
+    background: #1f2a35;
+    padding: 40px 20px;
+    color: #ccc;
+}
+
+.socials span {
+    font-size: 24px;
+    margin: 0 12px;
+    display: inline-block;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .card {
+        width: 50%;
+    }
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+    }
+}
